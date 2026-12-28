@@ -68,6 +68,7 @@ WebAssembly provides strong sandboxing inside a language runtime and is useful w
 - [Capsule](https://github.com/mavdol/capsule) - Secure AI agent runtime executing tasks in isolated WASM sandboxes with resource limits
 - [Eryx](https://github.com/eryx-org/eryx) - Rust library executing Python (CPython 3.14) in WebAssembly sandbox via Wasmtime
 - [AgentVM](https://github.com/deepclause/agentvm) - Node.js library running WASM-based Alpine Linux in worker threads for shell execution
+- [Cosmonic Control](https://cosmonic.com/control/) - Kubernetes-native WebAssembly platform that runs agents, tools and MCP servers as separately sandboxed components, with credential brokering, workload identity and egress denied by default (proprietary, built with CNCF wasmCloud, agent support experimental)
 - [amla-sandbox](https://github.com/amlalabs/amla-sandbox) - WASM sandbox with capability enforcement preventing shell escapes and unauthorized access
 
 ---
